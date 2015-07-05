@@ -1,6 +1,18 @@
 ```java
 
 
+import android.app.Fragment;
+
+import com.hkm.slidingmenulib.gestured.SlidingMenu;
+import com.hkm.slidingmenulib.layoutdesigns.app.SlidingAppCompactActivity;
+import com.hypebeast.demoslidemenu.pages.mainpageDemo;
+import com.hypebeast.demoslidemenu.pages.menupageDemo;
+
+```
+
+```java
+
+
 public class MainActivityDemo extends SlidingAppCompactActivity<Fragment> {
 
 
