@@ -9,7 +9,7 @@ import com.hypebeast.demoslidemenu.pages.mainpageDemo;
 import com.hypebeast.demoslidemenu.pages.menupageDemo;
 
 ```
-
+This is the out of box very basic implementation.
 ```java
 
 
