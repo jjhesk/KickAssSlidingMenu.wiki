@@ -44,7 +44,7 @@ public class SlidingExample extends Activity {
     
 }
 ```
-A more advanced implementation form extending `SlidingAppCompactActivity` 
+A more advanced implementation form extending `SlidingAppCompactActivity` so you can forget about the implementation above and focus on this one written as below:
 ```java
 public class SlidingExample extends SlidingAppCompactActivity {
 ....
