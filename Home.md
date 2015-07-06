@@ -45,6 +45,20 @@ public class SlidingExample extends Activity {
 }
 ```
 A more advanced implementation form extending `SlidingAppCompactActivity` 
+```java
+@Override
+    protected void customizeSlideMenuEdge(SlidingMenu sm) {
+        sm.setFadeDegree(0.35f);
+        sm.setMode(SlidingMenu.LEFT);
+        sm.setTouchModeAbove(SlidingMenu.TOUCHMODE_MARGIN);
+        sm.setBehindScrollScale(0.5f);
+        sm.setFadeDegree(0.34f);
+        sm.setBehindWidth(840);
+        sm.requestLayout();
+        sm.invalidate();
+    }
+
+```
 XML Usage
 -----
 If you decide to use SlidingMenu as a view, you can define it in your xml layouts like this:
