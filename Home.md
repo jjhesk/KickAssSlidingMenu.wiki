@@ -11,24 +11,19 @@ and then calling `SlidingMenu.attachToActivity(Activity activity, SlidingMenu.SL
 `SLIDING_WINDOW` will include the Title/ActionBar in the content section of the SlidingMenu, while `SLIDING_CONTENT`
 does not. You can check it out in the example app AttachExample Activity.
 
-__2.__      You can embed the SlidingMenu at the Activity level by making your Activity extend `SlidingActivity`.
-* In your Activity's onCreate method, you will have to call `setContentView`, as usual, and also 
-`setBehindContentView`, which has the same syntax as setContentView. `setBehindContentView` will place 
-the view in the "behind" portion of the SlidingMenu. You will have access to the `getSlidingMenu` method so you can
-customize the SlidingMenu to your liking.
-* If you want to use another library such as ActionBarSherlock, you can just change the SlidingActivities to extend
-the SherlockActivities instead of the regular Activities.
+__2.__      You can embed the SlidingMenu at the Activity level by making your Activity extend `SlidingAppCompactActivity`.
+* In your Activity's onCreate method, you will have to use fragment to implement the contents on each view for the menu and the content body by overriding the method `getFirstMenuFragment`, as usual, and also `getInitFragment`, which is represent the body of the content. `getFirstMenuFragment` will place 
+the view in the "behind" portion of the SlidingMenu. You will have access to the `customizeSlideMenuEdge ` method so you can customize the SlidingMenu to your liking.
 
 __3.__      You can use the SlidingMenu view directly in your xml layouts or programmatically in your Java code.
 * This way, you can treat SlidingMenu as you would any other view type and put it in crazy awesome places like in the
 rows of a ListView.
 * So. Many. Possibilities.
 
-Simple Example
+Very basic simple Example but you are not recommend to do that because you will have to make alot of setup in order to make it work. But this is the simple fundamental idea to implement the SlidingMenu. 
 -----
 ```java
 public class SlidingExample extends Activity {
-
 	@Override
 	public void onCreate(Bundle savedInstanceState) {
 		super.onCreate(savedInstanceState);
@@ -37,7 +32,7 @@ public class SlidingExample extends Activity {
 		setContentView(R.layout.content);
 		// configure the SlidingMenu
 		SlidingMenu menu = new SlidingMenu(this);
-        menu.setMode(SlidingMenu.LEFT);
+                menu.setMode(SlidingMenu.LEFT);
 		menu.setTouchModeAbove(SlidingMenu.TOUCHMODE_FULLSCREEN);
 		menu.setShadowWidthRes(R.dimen.shadow_width);
 		menu.setShadowDrawable(R.drawable.shadow);
@@ -49,12 +44,12 @@ public class SlidingExample extends Activity {
     
 }
 ```
-
+A more advanced implementation form extending `SlidingAppCompactActivity` 
 XML Usage
 -----
 If you decide to use SlidingMenu as a view, you can define it in your xml layouts like this:
 ```xml
-<com.jeremyfeinstein.slidingmenu.lib.SlidingMenu
+<com.hkm.slidingmenulib.gestured.SlidingMenu
     xmlns:sliding="http://schemas.android.com/apk/res-auto"
     android:id="@+id/slidingmenulayout"
     android:layout_width="fill_parent"
