@@ -46,7 +46,9 @@ public class SlidingExample extends Activity {
 ```
 A more advanced implementation form extending `SlidingAppCompactActivity` 
 ```java
-@Override
+public class SlidingExample extends SlidingAppCompactActivity {
+....
+    @Override
     protected void customizeSlideMenuEdge(SlidingMenu sm) {
         sm.setFadeDegree(0.35f);
         sm.setMode(SlidingMenu.LEFT);
@@ -57,6 +59,8 @@ A more advanced implementation form extending `SlidingAppCompactActivity`
         sm.requestLayout();
         sm.invalidate();
     }
+...
+}
 
 ```
 XML Usage
