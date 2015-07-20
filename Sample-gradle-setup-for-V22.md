@@ -13,7 +13,7 @@ android {
     buildToolsVersion "22.0.1"
 
     defaultConfig {
-        applicationId "com.hypebeast.ftestff"
+        applicationId "your app ID in here"
         minSdkVersion 15
         targetSdkVersion 22
         versionCode 1
