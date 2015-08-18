@@ -1,6 +1,12 @@
 Welcome to the BringItBackAdvanceSlidingMenu wiki!
 
+For more detail sample tutorials, please look into the sample code as listed:
 
+- [MainActivity](https://github.com/jjhesk/BringItBackAdvanceSlidingMenu/blob/master/AdvancedSlidingMenu/demoslidemenu/src/main/java/com/hypebeast/demoslidemenu/MainActivityDemo.java)
+
+- [Demo Right Slide](https://github.com/jjhesk/BringItBackAdvanceSlidingMenu/blob/master/AdvancedSlidingMenu/demoslidemenu/src/main/java/com/hypebeast/demoslidemenu/demohb.java)
+
+- [System expandable slide](https://github.com/jjhesk/BringItBackAdvanceSlidingMenu/blob/master/AdvancedSlidingMenu/demoslidemenu/src/main/java/com/hypebeast/demoslidemenu/demosys.java)
 
 How to Integrate this Library into Your Projects
 ------------------------------------------------
