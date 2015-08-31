@@ -1,4 +1,25 @@
-Welcome to the BringItBackAdvanceSlidingMenu wiki!
+Version Log History
+###v1.6.3
+- [x] fixed lilpop 5.0 issue
+- [x] full screen and transparent nagivation and status bar configurations
+- [x] building blocks ready for easy fast implementation
+
+###v1.6.0
+- [x] newsfeed abstract for instance implementation
+- [x] catelog abstract for showing grid views of items
+- [x] simple tree list for expandable list item view - allows many customizations
+- [x] menu banners on the list recycler view - allows many customizations
+
+###v1.5.5
+- [x] precoded treeview fragment menu
+
+###v1.5.2
+- [x] slide in and slide out options
+- [x] building external fragment swapping support for both v4 and v13
+- [x] precoded fragment support templates
+- [x] precoded fragment menu
+- [x] profile view menu
+- [x] fully slacky support menu layout implementations and customizations
 
 For more detail sample tutorials, please look into the sample code as listed:
 
